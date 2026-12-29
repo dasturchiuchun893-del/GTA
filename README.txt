@@ -1,1 +1,1 @@
-Modellar kodda protsedural yaratiladi (src/world.js, src/vehicle.js, src/player.js). Kelajakdagi GLTF/GLB fayllar shu yerga.
+Tovush va musiqa Web Audio API bilan sintez qilinadi (src/audio.js). Kelajakdagi audio fayllar shu yerga.
